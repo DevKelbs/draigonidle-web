@@ -31,7 +31,7 @@ export const site = {
   kitUid: "6b4067efe9",
   kitSrc: "https://draigon-idle.kit.com/6b4067efe9/index.js",
 
-  legalUpdated: "October 27, 2026",
+  legalUpdated: "December 13, 2026",
 };
 
 export const skills = [

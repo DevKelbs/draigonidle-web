@@ -6,7 +6,7 @@ import { site } from "../data/site";
 
 <BaseLayout
   title="Privacy Policy"
-  description="What Hatchfire and playhatchfire.com collect about you, and why. The short version: you can play without an account, and online play keeps only what it needs."
+  description="What Hatchfire and playhatchfire.com collect about you, and why. The short version: you can play without an account, and cloud saves keep only your guild."
 >
   <section class="page-head">
     <div class="container">
@@ -20,10 +20,11 @@ import { site } from "../data/site";
       <div class="callout">
         <p>
           <strong>The short version.</strong> You can play without an account, and then
-          your save stays on your phone. If you go online (cloud saves, Waymeet,
-          friends), our game server keeps your guild and what other players need to
-          see, and nothing more. There are no ads, no analytics and no tracking. You can
-          delete your online account from the game's Settings at any time.
+          your save stays on your phone. If you sign in, our game server keeps your
+          guild's save so you can pick it up on another phone, and nothing more. Hatchfire
+          is single-player: nothing about you is shown to other players. There are no ads,
+          no analytics and no tracking. You can delete your online account from the
+          game's Settings at any time.
         </p>
       </div>
 
@@ -43,21 +44,21 @@ import { site } from "../data/site";
         the save.
       </p>
 
-      <h2>Playing online</h2>
+      <h2>Cloud saves</h2>
       <p>
-        Cloud saves, Waymeet (the town you share with other players), friends, player
-        cards, raids and world events need our game server. They're optional: the game
-        asks before you use them, and plays on without them.
+        Cloud saves are optional. The game asks you to sign in when it first opens, and
+        plays the same if you choose to play offline. They keep a copy of your guild on our game server, so it's safe if
+        you lose your phone and can follow you to a new one.
       </p>
 
       <h3>Your account</h3>
       <p>
-        The first time you go online, the game makes an account on our server, known by
-        a random ID the app creates. It isn't your phone's hardware ID. If you sign in
-        with Apple or Google, that account is linked so your guild can follow you to
-        another phone. Apple or Google tells our server an ID for your account with
-        them, and may pass on the name or email address you chose to share. We use these
-        only to sign you in.
+        When you sign in, the game makes an account on our server, known by a random ID
+        the app creates. It isn't your phone's hardware ID. The account is linked to
+        your Apple or Google sign-in so your guild can follow you to another phone. Apple or Google tells our server an ID for your account with
+        them. Sign in with Apple doesn't ask for your name or email. Google may pass on
+        the name or email address on your Google account. We use these only to sign
+        you in.
       </p>
 
       <h3>What the server keeps</h3>
@@ -65,43 +66,16 @@ import { site } from "../data/site";
         <li>
           <strong>Your guild's save</strong>, so it can be restored on another phone, and
           a few earlier copies (up to ten, about an hour apart) in case a save goes wrong.
+          The save includes whether you own the full game.
         </li>
         <li>
-          <strong>Your player card</strong>: your leader's and guild's names, their look,
-          crest and banner, your dragon, your hall's level, the counts you've earned
-          and the two things you pin. Other players can see it.
-        </li>
-        <li>
-          <strong>Your hall</strong>, without anything private in it, so your friends can
-          visit it.
-        </li>
-        <li>
-          <strong>Friends</strong>: your friends, requests, and anyone you've blocked.
-          Friends see when you last played.
-        </li>
-        <li>
-          <strong>Online play</strong>: what you've earned from world events and work
-          parties until the game collects it, and the moves a raid or a sparring bout
-          needs while it's on.
-        </li>
-        <li>
-          <strong>Your birth year and that you accepted the chat rules</strong>, if you
-          give them to type in Waymeet's chat. The year can't be changed once given.
-        </li>
-        <li>
-          <strong>Moderation</strong>: reports, a moderator's actions (a name reset, a
-          muted chat, a suspension) and the reason for them.
+          <strong>Your account</strong>: its ID, and the Apple or Google ID it's linked
+          to, if you signed in.
         </li>
       </ul>
-
-      <h3>Chat</h3>
       <p>
-        Waymeet's chat is passed between the players in the same copy of the town and
-        run through a word filter. It isn't stored with your account. The server holds
-        the last lines said in each copy of the town for a short while, so that if
-        someone reports a player, the lines around it can be kept with the report for a
-        moderator to read. Lines you send are shown to other players with your leader's
-        name.
+        None of it is shown to other players. There's no chat, no player profiles and no
+        friends list.
       </p>
 
       <h3>Connections</h3>
@@ -114,11 +88,10 @@ import { site } from "../data/site";
 
       <h3>How long it's kept</h3>
       <p>
-        Your account and what it holds are kept while the account exists. When you
-        delete it, your save, card, hall, friends and sign-in links go with it, and an
-        Apple sign-in is cancelled too. Reports and moderators' notes about an account
-        may be kept a while longer, so a moderator can still act on them. Copies in
-        our server's backups are replaced as new backups are made.
+        Your account and its saves are kept while the account exists. When you delete
+        it, your saves and sign-in links go with it, and an Apple sign-in is cancelled
+        too. Copies in our server's backups are replaced as new backups are made, within
+        about two weeks.
       </p>
 
       <h2>What the game doesn't do</h2>
@@ -193,26 +166,23 @@ import { site } from "../data/site";
       <p>
         We don't sell personal information and we don't share it for advertising. The
         only companies involved are the ones named above (Apple, Google, Cloudflare and
-        Kit), each for the job described. Other players see only what's described above
-        as shown to them: your card, your chat lines, and, for friends, your hall and
-        when you last played.
+        Kit), each for the job described. Nothing about you is shown to other players.
       </p>
 
       <h2>Children</h2>
       <p>
-        {site.name} isn't directed at children under 13. In Waymeet's chat, anyone who
-        says they're under 13, or doesn't give a birth year, can only send and see the
-        game's own set phrases, never typed messages. If you believe a child has given
-        us personal information, tell us and we'll delete it.
+        {site.name} isn't directed at children under 13, and has no chat or way to
+        contact other players. If you believe a child has given us personal information,
+        tell us and we'll delete it.
       </p>
 
       <h2>Your choices</h2>
       <ul>
         <li>Play offline: nothing is sent to us.</li>
-        <li>Turn cloud saves off in the game; your player card is taken down with them.</li>
         <li>
-          Delete your online account in the game's Settings. This removes it from our
-          server; the guild on your phone stays.
+          Delete your online account in the game's Settings (Account, then Delete
+          account). This removes it and its saves from our server and turns cloud saves
+          off; the guild on your phone stays.
         </li>
         <li>To erase your game data on your phone, delete the app.</li>
         <li>To leave the newsletter, use the link in any email.</li>
